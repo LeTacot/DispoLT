@@ -1,4 +1,4 @@
-Date;Statut;Tarif
+Date;Statut;Prix
 2027/01/01;S;60,00
 2027/01/02;S;60,00
 2027/01/03;S;60,00
